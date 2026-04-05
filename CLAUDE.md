@@ -309,13 +309,15 @@ Keep the following fields populated and accurate at all times:
 [package]
 name = "appthere-color"
 version = "x.y.z"
-edition = "2021"
+edition = "2024"
 license = "Apache-2.0"
 description = "Document-aware color management for Rust — pure Rust ICC transforms, CMYK, soft proofing, and print-ready color policies"
 repository = "https://github.com/appthere/appthere-color"
 keywords = ["color", "icc", "cmyk", "color-management", "print"]
 categories = ["graphics", "multimedia"]
 ```
+
+The crate targets Rust edition 2024. Do not change this to 2021. Edition 2024 is stable as of Rust 1.85 and is the correct choice for new crates with no legacy MSRV constraint.
 
 ### 10. `no_std` Compatibility
 

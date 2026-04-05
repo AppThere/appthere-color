@@ -1,7 +1,7 @@
 [package]
 name = "appthere-color"
 version = "0.1.0"
-edition = "2021"
+edition = "2024"
 license = "Apache-2.0"
 description = "Document-aware color management for Rust — pure Rust ICC transforms, CMYK, soft proofing, and print-ready color policies"
 repository = "https://github.com/appthere/appthere-color"
