@@ -1,6 +1,4 @@
-use appthere_color::{
-    ColorTransform, IccProfile, RenderingIntent,
-};
+use appthere_color::{ColorTransform, IccProfile, RenderingIntent};
 
 #[test]
 fn srgb_to_adobe_rgb_round_trip() {
